@@ -2,7 +2,7 @@
 
 # Real Time Messaging Protocol _(Latency)_
 
-# Http Dynamic Streaming _(encryption)_
+# Http Dynamic Streaming _(encryption & DRM support)_
 
 # Microsoft Smooth Streaming _(Not use very frequently)_
 
