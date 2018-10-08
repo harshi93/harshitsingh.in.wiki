@@ -1,9 +1,9 @@
-# Http Live Streaming (Scalability)
+# Http Live Streaming _(Scalability)_
 
-# Real Time Messaging Protocol (Latency)
+# Real Time Messaging Protocol _(Latency)_
 
-# Http Dynamic Streaming (encryption)
+# Http Dynamic Streaming _(encryption)_
 
-# Microsoft Smooth Streaming (Not use very frequently)
+# Microsoft Smooth Streaming _(Not use very frequently)_
 
-# MPEG-Dynamic Adaptive Streaming over Http (codec agnostic, allows utilization of a variety of encoders)
+# MPEG-Dynamic Adaptive Streaming over Http _(codec agnostic, allows utilization of a variety of encoders)_
