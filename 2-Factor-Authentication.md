@@ -9,3 +9,9 @@ It's based on the following three factors
 
 # TOTP
 
+# Three critical component of 2 Factor Authentication
+- Shared secret
+- Input Time
+- Signing Function
+- Strip few characters of the hash, pass on the few character string to alphanumeric to number conversion function
+the resulting number is your OTP  
