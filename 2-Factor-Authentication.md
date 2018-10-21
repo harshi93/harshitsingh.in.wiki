@@ -9,7 +9,7 @@ It's based on the following three factors
 
 # TOTP
 
-# Three critical component of 2 Factor Authentication
+# Critical Component
 - Shared secret
 - Input Time
 - Signing Function
