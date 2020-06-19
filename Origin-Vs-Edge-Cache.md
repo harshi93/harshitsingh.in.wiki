@@ -1,3 +1,0 @@
-# Origin Cache
-
-# Edge Cache
