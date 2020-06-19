@@ -1,4 +1,0 @@
-# Anycast
-# Broadcast
-# Multicast
-# Unicast
